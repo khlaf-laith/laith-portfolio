@@ -22,5 +22,5 @@ Works with `mailto:` out of the box. To send real email, create a Resend account
 - `lib/hero-geometry.ts` and `lib/parallax.ts` are the shared geometry and motion maths (unit tested).
 - Avatar images: `public/avatars/` (WebP, with 700 px and 1402 px variants).
 
-## Project visuals
+### Project visuals
 The project images are illustrative mockups, labelled as such. Replace `ProjectMockup` with real screenshots when available.
